@@ -1,0 +1,98 @@
+body {
+  background-color: #2b2b2b;
+  background-image: url(./space2.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 2000px;
+}
+
+#Figma {
+  color: #ffffff;
+  display: inline-block;
+}
+
+.title {
+  display: flex;
+}
+
+.top {
+  background-color: #3b3b3b;
+  width: 240px;
+  height: 238px;
+  border-radius: 20px;
+  text-align: center;
+  display: inline-block;
+  margin: 10px;
+}
+
+.top-image {
+  border-radius: 100px;
+  width: 120px;
+  height: 120px;
+  margin-top: 20px;
+  display: inline-block;
+}
+span {
+  color: #858584;
+}
+
+.arts {
+     background-color: #3b3b3b;
+     width: 240px;
+     height: 316px;
+     border-radius: 20px;
+     display: inline-block;
+     margin: 10px;
+}
+
+.arts-image {
+    width: 240px;
+    height: 240px;
+}
+
+.h {
+    text-align: left;
+    margin-left: 5px;
+    display: inline-block;
+}
+
+.more {
+    background-color: #3b3b3b;
+    width: 330px;
+    height: 469px;
+     border-radius: 20px;
+     display: inline-block;
+     margin: 10px;
+     border-radius: 20px;
+}
+
+.more-image {
+    width: 330px;
+    height: 296px;
+}
+
+.title2 {
+   margin-right: 200px;
+   display: inline-block;
+}
+.title1 {
+    margin-right: 250px;
+    margin-bottom: 0px;
+    display: inline-block;
+}
+
+.title3 {
+    margin-bottom: 0px;
+    display: inline-block;
+    margin-left: 200px;
+}
+
+.works {
+    background-color: #3b3b3b;
+    width: 330px;
+    height: 439px;
+    display: inline-block;
+    margin: 10px;
+    border-radius: 20px;
+    text-align: center;
+}
